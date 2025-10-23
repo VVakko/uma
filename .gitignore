@@ -205,3 +205,11 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Data Files
+data/*
+!data/.gitkeep
+
+# Log Files
+logs/*
+!logs/.gitkeep
